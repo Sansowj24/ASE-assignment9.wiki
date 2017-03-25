@@ -1,4 +1,4 @@
-# ASE ASSIGNMENT2                                                                   
+# ASE ASSIGNMENT9                                                                   
 SOWJANYA POLEPALLY
 CLASS ID: 73
 
@@ -8,12 +8,12 @@ LOGIN PAGE
 
 LOGIN THROUGH GOOGLE ACCOUNT MASHUP
 
-![](https://github.com/Sansowj24/ASE-assignment-9/blob/master/documentation/sanj.PNG)
+![](https://github.com/Sansowj24/ASE-assignment9/blob/master/documentation/myacct.PNG)
 
 HOME PAGE
 
-![](https://github.com/Sansowj24/ASE-assignment-9/blob/master/documentation/home.PNG)
+![](https://github.com/Sansowj24/ASE-assignment9/blob/master/documentation/home.PNG)
 
 RESULTS PAGE
 
-![](https://github.com/Sansowj24/ASE-assignment-9/blob/master/documentation/school.PNG)
+![](https://github.com/Sansowj24/ASE-assignment9/blob/master/documentation/school.PNG)
